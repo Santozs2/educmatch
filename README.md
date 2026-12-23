@@ -36,6 +36,7 @@ O aluno responde 10 perguntas e recebe os **5 cursos mais parecidos com o perfil
 - [Privacidade](#-privacidade)
 - [Documentação](#-documentação)
 - [Como contribuir](#-como-contribuir)
+- [Licença](#-licença)
 
 ## ✨ Funcionalidades
 
@@ -338,6 +339,10 @@ O fluxo é **feature → `develop` → `main`**. As branches `main` e `develop` 
 3. Escreva as mensagens de commit no padrão [Conventional Commits](https://www.conventionalcommits.org/pt-br/), por exemplo `feat(painel): ...` ou `fix(quiz): ...`.
 4. Abra o PR para a `develop`. A CI precisa passar.
 5. O merge da `develop` na `main` publica em produção automaticamente.
+
+## 📄 Licença
+
+Distribuído sob a licença [MIT](LICENSE): qualquer pessoa pode usar, copiar, modificar e distribuir o código, desde que mantenha o aviso de copyright e a licença.
 
 ---
 
